@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lecture 3- Advance CSS Properties</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script4.js"></script>
+</head>
+<body>
+    <h1>Lecture 3- Advance CSS Properties</h1>
+    <h2>Section 1: Transitions</h2>
+    <p>Hover over the box to see the transition effect.</p>
+    <div class="transition-box"></div>
+
+    <h2>Section 2: Animations</h2>
+    <p>Observe the moving ball animation.</p>
+    <div class="animated-ball"></div>
+
+    <h2>Section 3: Advance Selectors</h2>
+
+    <div class="parent">
+        <h3>Descendent Selector (div.parent p)</h3>
+        <p>This paragraph is a descendent.</p>
+        <div>
+            <p>This nested paragraph is also a descendent</p>
+        </div>
+    </div>
+
+    <div class="parent-child">
+        <h3>Child Selector (.parent-child>p)</h3>
+        <p>This is a direct child paragraph and not a direct child.</p>
+        <div>
+            <p>This is a nested paragraph and not a direct child.</p>
+        </div>
+    </div>
+    <h3>Adjacent Sibling Selector(.adjacent+p)</h3>
+    <div class="adjacent">Box A</div>
+    <p>This paragraph is an adjacent sibling and will be styled.</p>
+    <p>This paragraph is not adjacent to the class and won't be styled.</p>
+
+    <h3>Pseudo-class Selectors</h3>
+    <ul class="pseudo-list">
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+    </ul>
+
+    <h2>Section 4: Media Queries</h2>
+    <p>Resize the browser window to see the background color change below 600px width.</p>
+</body>
+</html>
